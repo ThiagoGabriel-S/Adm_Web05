@@ -1,4 +1,4 @@
-# Projeto Mobilidade Urbana
+# Projeto Canva sobre Pirataria
 
 Landing page didática com vídeo (Canva), formulário (Google Forms), PDF e LGPD.
 
@@ -12,6 +12,3 @@ https://randomamn.github.io/Projeto-canva/
 
 ## Tecnologias
 HTML5, CSS3, Google Forms, Canva (embed), GitHub Pages.
-
-## Entrega
-Envie o link deste repositório no relatório: https://forms.gle/zbUB57A4FteUDsKSA
