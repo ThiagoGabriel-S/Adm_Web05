@@ -3,7 +3,7 @@
 Landing page didática com vídeo (Canva), formulário (Google Forms), PDF e LGPD.
 
 ## Link público do projeto
-https://randomamn.github.io/Projeto-canva/
+https://thiagogabriel-s.github.io/Adm_Web05
 
 ## Estrutura
 - index.html
